@@ -120,7 +120,7 @@ dialog{border:0;padding:0;background:var(--cream);color:var(--navy);max-width:mi
 .cinema-steps .is-active button{color:#f7f5f0}.cinema-steps .is-active button::before{width:46px;background:#c4ad70}
 .cinema-progress{position:absolute;left:0;right:0;bottom:0;height:2px;background:#f7f5f01f}
 .cinema-progress i{position:absolute;inset:0;background:linear-gradient(90deg,#85641e,#e3c259);transform-origin:left;transform:scaleX(0)}
-.cinema-scroll{position:absolute;left:50%;bottom:34px;translate:-50% 0;font-size:10px;letter-spacing:2.4px;text-transform:uppercase;color:#f7f5f0b3;display:grid;justify-items:center;gap:12px;transition:opacity .6s}
+.cinema-scroll{position:absolute;left:50%;bottom:78px;translate:-50% 0;font-size:10px;letter-spacing:2.4px;text-transform:uppercase;color:#f7f5f0b3;display:grid;justify-items:center;gap:12px;transition:opacity .6s}
 .cinema-scroll span{width:1px;height:44px;background:linear-gradient(#f7f5f000,#e3c259);animation:scrollcue 2.2s ease-in-out infinite;transform-origin:top}
 @keyframes scrollcue{0%{transform:scaleY(0)}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 .cinema.is-started .cinema-scroll{opacity:0}

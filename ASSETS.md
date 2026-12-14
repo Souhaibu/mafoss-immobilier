@@ -12,6 +12,12 @@ Prompt villa : illustration architecturale réaliste d’une villa urbaine ficti
 
 Prompt appartement : illustration architecturale réaliste d’un appartement fictif inspiré de Mermoz à Dakar, séjour ouvert sur terrasse plantée ombragée, tissu urbain bas en arrière-plan, travertin, noyer, lin clair, lumière solaire sénégalaise. Sans texte, logo ni monument étranger.
 
+## Accueil cinématique (séquences d’images)
+
+`dist/assets/cinema/<chapitre>/d/001-096.webp` (bureau, 1280 px) et `m/` (mobile, 540×960) : séquences lues au défilement par `dist/cinema.js`, produites par `scripts/cinema-frames.sh <video.mp4> <chapitre> [images] [cadrage mobile]`.
+
+Version actuelle (provisoire) : mouvements de caméra lents calculés avec ffmpeg sur des visuels existants — `aerial` sur `dakar-plateau.jpg` (adaptation sous CC BY-SA 3.0, même attribution que ci-dessus), `blueprint` sur `villa-concept`, `interior` sur `apartment-concept`. À remplacer par des vidéos conceptuelles générées avec Higgsfield (images Nano Banana Pro + vidéo Seedance) en relançant le script ; mettre alors à jour la légende `.cinema-caption` de `src/home.html` et cette section (date, modèles, prompts).
+
 ## Logo
 
 `logo-mafos.webp` (fonds clairs), `logo-mafos-light.webp` (fonds sombres, texte éclairci) et `favicon.svg` (pictogramme du logo) : dérivés du logo MAFOS Holding fourni le 17 octobre 2026, dont l’original est conservé dans `source-assets/logo-mafos-holding.webp`. Couleurs de référence : bleu nuit `#001a3c`, bleu du pictogramme `#003668` → `#000f29`, or `#e3c259` (dégradé `#f8d487` → `#a27a25`).
